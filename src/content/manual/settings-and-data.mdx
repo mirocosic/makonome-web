@@ -152,7 +152,7 @@ On Android this section is called **Data**. It has **Back Up to File**, **Restor
 
 Backup files are free, and they also move your data between iPhone and Android. See [Sharing and backup files](/manual/sharing-and-backup/#back-up-to-a-file).
 
-At the bottom of Settings you see the app version and, in parentheses, the build number, for example **Version 1.4.0 (90)**. The build number differs between platforms. Mention both when you report a problem.
+At the bottom of Settings you see the app version and, in parentheses, the build number, for example **<Platform only="ios mac" inline>Version 1.4.1 (96)</Platform><Platform only="android" inline>Version 1.4.0 (27)</Platform>**. The build number differs between platforms. Mention both when you report a problem.
 
 ## iCloud backup and restore
 
@@ -193,7 +193,9 @@ That's it: Makonome finds the backup on the first launch and restores it. If you
 - If you are not signed in to iCloud, Settings shows **Sign in to iCloud to restore your backup**. Sign in, then open Makonome again. Until the restore works, Makonome doesn't back up, so your old backup isn't replaced by an empty one.
 - If there is no network, Makonome tries again the next time you open it.
 
-The backup is not a live sync between devices. Presets you make on one device don't show up on another while both are in use. All your devices with the same Apple ID back up to the same place, so the backup holds what the device that backed up last had.
+All your devices with the same Apple Account back up to the same place, and each backup combines what's already there with this device's data. So the backup holds the presets, collections and practice sessions of all your devices. If you delete something on one device, it goes from the backup at that device's next backup, unless another device still has it.
+
+The backup is not a live sync between devices. Presets you make on one device don't show up on another while both are in use: a backup comes back only when you install Makonome fresh.
 
 ## Reset all data
 
@@ -203,9 +205,18 @@ The backup is not a live sync between devices. Presets you make on one device do
 - your presets and collections
 - your practice history and streaks
 - the total usage time
-- the pitch (back to 0)
+- a practice session that is running
+- the [loaded preset](/manual/presets-and-collections/#the-loaded-preset)
 
-It asks first. This can't be undone. Your other settings stay, like the tempo, the sound, the theme, the trainers and your weekly goal. If the backup is on, Makonome backs up the cleared state right away, so the old data doesn't come back when you reinstall.
+It also turns off the practice reminder (its time is kept) and puts the pitch back to 0.
+
+It asks first, with three choices:
+
+- **Back Up First:** makes a [backup file](/manual/sharing-and-backup/#back-up-to-a-file) you can restore later, then asks again. Nothing is deleted yet.
+- **Reset:** deletes everything listed above. This can't be undone.
+- **Cancel**
+
+Your other settings stay, like the tempo, the sound, the volume, the theme, the trainers and your weekly goal. If the iCloud backup is on, Makonome replaces it with the cleared state right away, so the old data doesn't come back when you reinstall.
 </Platform>
 
 <Platform only="android">

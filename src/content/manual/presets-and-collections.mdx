@@ -38,7 +38,7 @@ Set up the metronome first: tempo, time signature, subdivision and beat accents.
 5. Tap **Save**.
 </Platform>
 
-<Screenshot name="preset-new" alt="The New Preset form with the name My Preset, empty Artist and Notes fields, and Current Settings: BPM 120, Time Signature 4/4, Subdivision Quarter Notes, Accented Beats 1, and a Save button" caption="A new preset saves the current settings." />
+<Screenshot name="preset-new" alt="The New Preset form with the name My Preset, empty Artist and Notes fields, and Current Settings: BPM 120, Time Signature 4/4, Subdivision Quarter Notes, Sound Click, Accented Beats 1, and a Save button" caption="A new preset saves the current settings." />
 
 A preset saves:
 
@@ -56,6 +56,25 @@ A preset does not save the volume, pitch, trainers, count-in or auto stop. Those
 ## Load a preset
 
 Tap <Platform only="ios mac" inline>the green load button on the right of the preset</Platform><Platform only="android" inline>the preset's row</Platform>. Makonome goes back to the metronome screen with the preset's settings. If the metronome is playing, it switches at once and starts again at bar 1.
+
+<Platform only="ios mac">
+
+### The loaded preset
+
+The preset you loaded shows in a bar above the dial, with its name and artist. Makonome remembers it on this device, also after you close the app.
+
+When you change the tempo, time signature, subdivision, accents or sound, the bar shows **Edited**, and the line above the name says what changed, for example **132 BPM · saved at 120**, or **Settings changed** when more than one thing changed. The preset itself doesn't change until you save.
+
+Tap the bar to see:
+
+- **Update Preset:** saves the metronome's current settings to the preset. Needs Pro.
+- **Revert to Saved:** goes back to the preset's settings. If the metronome plays, it starts again at bar 1.
+- **Edit Preset…:** opens the preset's name, artist, notes and settings. Needs Pro.
+- **Unload Preset:** takes the preset off the bar. The metronome keeps its current settings. The **✕** on the bar does the same.
+
+Loading another preset replaces it. Playing a collection replaces the bar with the [collection's player bar](#play-a-collection).
+
+</Platform>
 
 Each row shows the name and artist, the tempo, meter and subdivision (with dots for the rests, if it has any), the beats that differ from the usual (for example **Beats 3, 5 accented** or **Beat 1 muted**), and the notes. Beat 1 is accented unless you change it, so it is listed only when it isn't.
 
@@ -95,7 +114,7 @@ A preset moves only inside its own section: **Favorites** or **All Presets**.
 ## Edit, duplicate and delete
 
 <Platform only="ios mac">
-- **Edit:** swipe right on a preset, or touch and hold it and pick **Edit**. You can change the name, the artist and the notes. The settings are shown but you can't change them here: to change them, load the preset, change the metronome, and save a new preset.
+- **Edit:** swipe right on a preset, or touch and hold it and pick **Edit**. You can change the name, the artist and the notes. To change its settings, set up the metronome the way you want, open **Edit**, and turn on **Use Current Metronome Settings**. Each changed setting shows its old and new value. Tap **Save** to keep them. The switch shows only when the metronome's settings differ from the preset's. You can also use **Update Preset** on the [loaded preset](#the-loaded-preset).
 - **Duplicate:** touch and hold a preset and pick **Duplicate**. The copy is called "(Copy)", for example "Rock 120 (Copy)", and sits under the original.
 - **Delete:** swipe left on a preset, or touch and hold it and pick **Delete**. It is deleted at once, with no question, and removed from every collection.
 

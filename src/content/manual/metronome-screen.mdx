@@ -10,6 +10,8 @@ The Metronome tab is where you set the tempo, start and stop, and choose which b
 
 <Screenshot name="metronome-idle" alt="The Metronome tab stopped at 120 BPM in 4/4: four beat rings at the top, the label Quarter Notes and 4/4, the BPM dial, and five buttons at the bottom" caption="The metronome screen, stopped." />
 
+<Screenshot name="metronome-idle" alt="The Metronome tab on Android, stopped at 120 BPM in 4/4: four beat rings, the label 4/4 Quarter Notes, the BPM dial right above the buttons tap tempo, sound, play, 4/4 and ⋮" only="android" caption="The metronome screen on Android, stopped." />
+
 From top to bottom:
 
 <Platform only="ios mac">
@@ -27,7 +29,9 @@ From top to bottom:
 - **Top bar:** the Visualization button on the left, always there, and the Presets button on the right.
 - **Beat rings:** one ring for each beat of the bar. Tap a ring to accent or mute that beat.
 - **Meter label:** the time signature and the subdivision, for example "4/4 ♩ Quarter Notes". With [rests](/manual/time-signatures/#rests-inside-the-beat), dots after the subdivision show the pattern. Tap it to open the Time Signature sheet. While the metronome plays, the bar and beat readout takes its place.
-- **The BPM dial:** the tempo, with − and + buttons and the tempo name.
+- **Chips:** **Gap** and **Tempo+** or **Tempo−** show under the meter label while the [Gap Trainer or Tempo Changer](/manual/trainers/) is on. While the metronome plays, they show how far the trainer is. Tap one to open its settings.
+- **Preset or collection bar:** the [preset you loaded](/manual/presets-and-collections/#the-loaded-preset), or the [collection you play](/manual/presets-and-collections/#play-a-collection).
+- **The BPM dial:** the tempo, with − and + buttons and the tempo name. It sits right above the bottom buttons and stays in place when the chips or the bar come and go.
 - **Bottom buttons:** tap tempo, sound, play/stop, time signature (it shows the meter, for example **4/4**), and the ⋮ menu.
 
 In a wide window, like a tablet in landscape, the screen splits into two columns.
@@ -158,13 +162,7 @@ While the metronome plays, the line under the beat rings shows where you are:
 
 <Screenshot name="metronome-main" alt="The metronome playing at 120 BPM, with beat 3 lit and the readout Bar 2, Beat 3" only="mac" caption="The readout on Mac." />
 
-<Platform only="ios mac">
-When Gap Trainer or Tempo Changer is on, its chip under the settings row shows its state while the metronome plays, for example **Gap · Normal (2/4)** or **Tempo+ · +2 in 3 bars**. Tap a chip to open that trainer's settings. See [Trainers](/manual/trainers/).
-</Platform>
-
-<Platform only="android">
-When Gap Trainer or Tempo Changer is on, a second line under the readout shows its state while the metronome plays, and the ⋮ button is highlighted while a trainer is on. See [Trainers](/manual/trainers/).
-</Platform>
+When Gap Trainer or Tempo Changer is on, its chip shows its state while the metronome plays, for example **Gap · Normal (2/4)** or **Tempo+ · +2 in 3 bars**. Tap a chip to open that trainer's settings.<Platform only="android" inline> The ⋮ button is also highlighted while a trainer is on.</Platform> See [Trainers](/manual/trainers/).
 
 ## The More menu
 

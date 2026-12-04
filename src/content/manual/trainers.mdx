@@ -64,12 +64,14 @@ On Android the settings are called **Starting Muted Bars**, **Add Bars per Cycle
 
 ### While the Gap Trainer plays
 
-- <Platform only="ios mac" inline>A **Gap** chip shows under the settings row while the Gap Trainer is on. Tap it to open the Gap Trainer settings.</Platform><Platform only="android" inline>The ⋮ button is highlighted while the Gap Trainer is on.</Platform>
-- <Platform only="ios mac" inline>While the metronome plays, the chip shows where you are: **Gap · Normal (2/4)** or **Muted (1/4)** in Pattern, **Normal (7 s)** or **Muted (3 s)** in Timed.</Platform><Platform only="android" inline>Under the bar and beat readout, a line shows where you are: **Normal (2/4)** or **Muted (1/4)** in Pattern, **Normal (7 s)** or **Muted (3 s)** in Timed. The line shows only while the metronome plays.</Platform>
+- A **Gap** chip shows above the dial while the Gap Trainer is on. Tap it to open the Gap Trainer settings.<Platform only="android" inline> The ⋮ button is highlighted too.</Platform>
+- While the metronome plays, the chip shows where you are: **Gap · Normal (2/4)** or **Muted (1/4)** in Pattern, **Normal (7 s)** or **Muted (3 s)** in Timed.
 - In a gap the beat rings, the [screen flash](/manual/sound-and-feel/#screen-flash), the numbers in the [visualizations](/manual/sound-and-feel/#visualizations) and [haptic feedback](/manual/sound-and-feel/#haptic-feedback) all stop, and the bar and beat readout holds its last value. A moving visualization, like the Pendulum, keeps moving.
 - If you change the Gap Trainer while the metronome plays, it starts over at the next bar.
 
 <Screenshot name="gap-trainer-playing" alt="The metronome in a muted bar: the beat rings are dark, the readout holds Bar 4, Beat 4, and the Gap chip under Quarter Notes · 4/4 reads Gap · Muted (3/4)" only="ios" caption="In a muted bar the rings go dark." />
+
+<Screenshot name="gap-trainer-playing" alt="The metronome on Android in a muted bar: the beat rings are dark, the Gap chip under 4/4 Quarter Notes reads Gap · Muted (1/2), and the ⋮ button is highlighted" only="android" caption="A muted bar on Android." />
 
 ### Gap Trainer reference
 
@@ -112,11 +114,13 @@ On Android the switch at the top is called **Enabled**. **Faster** and **Slower*
 ### While the Tempo Changer plays
 
 - The tempo changes by the BPM Change at each step. The dial follows, so you always see the current tempo.
-- <Platform only="ios mac" inline>A **Tempo+** or **Tempo−** chip shows under the settings row while the Tempo Changer is on. Tap it to open the Tempo Changer settings.</Platform><Platform only="android" inline>The ⋮ button is highlighted while the Tempo Changer is on.</Platform>
-- <Platform only="ios mac" inline>While the metronome plays, the chip counts down to the next step: **Tempo+ · +2 in 3 bars**, **−2 in 1 bar**, or with Time, **+2 every 30s**.</Platform><Platform only="android" inline>Under the bar and beat readout, a line counts down to the next step: **Tempo +2 in 3 bars**, **Tempo −2 in 1 bar**, or with Time, **+2 BPM every 30s**.</Platform>
+- A **Tempo+** or **Tempo−** chip shows above the dial while the Tempo Changer is on. Tap it to open the Tempo Changer settings.<Platform only="android" inline> The ⋮ button is highlighted too.</Platform>
+- While the metronome plays, the chip counts down to the next step: **Tempo+ · +2 in 3 bars**, **−2 in 1 bar**, or with Time, **+2 every 30s**.
 - When you stop the metronome, the dial stays at the tempo you reached. Set the start tempo again before the next run.
 
 <Screenshot name="tempo-changer-playing" alt="The metronome playing at 120 BPM with the readout Bar 3, Beat 2, and the Tempo+ chip under Quarter Notes · 4/4 reading +2 in 2 bars" only="ios" caption="Two bars to the next step." />
+
+<Screenshot name="tempo-changer-playing" alt="The metronome on Android playing at 106 BPM, with the Tempo+ chip under 4/4 Quarter Notes reading +2 in 5 bars, and the ⋮ button highlighted" only="android" caption="Five bars to the next step on Android." />
 
 ### At the target
 
@@ -124,7 +128,7 @@ With **Target BPM** on, the tempo changes until it gets to the target. A step ne
 
 What happens then depends on your choice:
 
-- **Stay:** the metronome keeps playing at the target, and <Platform only="ios mac" inline>the chip shows **160 reached**</Platform><Platform only="android" inline>the line shows **Target reached: 160 BPM**</Platform>.
+- **Stay:** the metronome keeps playing at the target, and the chip shows **160 reached**.
 - **Restart:** after one more interval at the target, the tempo jumps back to the start tempo and changes again from there.
 - **Bounce:** after one more interval at the target, the tempo steps back to the start tempo, holds it for one interval, and goes again. It keeps going until you stop the metronome.
 

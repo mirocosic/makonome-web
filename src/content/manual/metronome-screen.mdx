@@ -17,8 +17,8 @@ From top to bottom:
 <Platform only="ios mac">
 - **Top bar:** the Presets button on the right. The Visualization and Ableton Link buttons appear on the left when you turn them on in [Experimental Features](/manual/getting-started/#experimental-features).
 - **Beat rings:** one ring for each beat of the bar. Tap a ring to accent or mute that beat.
-- **Bar and beat readout:** where you are in the bar, while the metronome plays.
-- **Settings row:** the subdivision and the time signature, for example "♩ Quarter Notes · 4/4". With [rests](/manual/time-signatures/#rests-inside-the-beat), dots after the subdivision show the pattern.
+- **Bar and beat readout:** where you are in the bar, while the metronome plays. Tap it to open the Time Signature sheet.
+- **Settings row:** the subdivision and the time signature, for example "♩ Quarter Notes · 4/4". With [rests](/manual/time-signatures/#rests-inside-the-beat), dots after the subdivision show the pattern. Tap it to open the Time Signature sheet.
 - **Chips:** **Gap** and **Tempo+** or **Tempo−** show under the settings row while the [Gap Trainer or Tempo Changer](/manual/trainers/) is on. While the metronome plays, they show how far the trainer is. Tap one to open its settings.
 - **Preset or collection bar:** the [preset you loaded](/manual/presets-and-collections/#the-loaded-preset), or the [collection you play](/manual/presets-and-collections/#play-a-collection).
 - **The BPM dial:** the tempo, with − and + buttons and the tempo name. It sits right above the bottom buttons and stays in place when the chips or the bar come and go.
@@ -130,8 +130,26 @@ On Mac, press <kbd>Space</kbd> to start and stop, or use **Metronome → Play / 
 </Platform>
 
 <Platform only="android">
-While the metronome plays, Android shows a Makonome notification with **Pause**, so you can pause it from another app or the lock screen. When a phone call pauses the metronome, the notification also has **Stop**.
+While the metronome plays, Android shows a Makonome notification with **Pause**, so you can pause it from another app or the lock screen. When a phone call pauses the metronome, the notification says **Paused** and also has **Stop**.
 </Platform>
+
+## Headset, lock screen and media keys
+
+<Platform only="ios">
+You can start and stop the metronome from your headphones or AirPods, the Lock Screen and Control Center. While a [collection plays](/manual/presets-and-collections/#play-a-collection), the next and previous buttons switch presets.
+
+On iPhone and iPad these controls work when **Play Over Other Audio** is off: see [Play over other audio](/manual/settings-and-data/#sound). With it on, Makonome plays along with your music, and iOS gives the controls to the music app.
+</Platform>
+
+<Platform only="mac">
+On Mac, the play/pause media key (<kbd>F8</kbd>) starts and stops the metronome, and Makonome shows in **Now Playing** in the menu bar, with play, pause and, while a [collection plays](/manual/presets-and-collections/#play-a-collection), next and previous. This is always on.
+</Platform>
+
+<Platform only="android">
+You can start and stop the metronome from Bluetooth and wired headset buttons, the lock screen, the media player in Quick Settings and the Makonome notification. While a [collection plays](/manual/presets-and-collections/#play-a-collection), **Next** and **Previous** switch presets. A headset button can start the metronome even when Makonome isn't open: it plays your last settings. The controls work whether **Play Over Other Audio** is on or off.
+</Platform>
+
+The controls show the preset you loaded (or the collection, or "Makonome") and the tempo with the meter, for example **120 BPM · 7/8**. They're free.
 
 ## Beat accents and muting
 
@@ -159,6 +177,8 @@ While the metronome plays, the line under the beat rings shows where you are:
 - **Bar 3 of 10, Beat 2:** with [auto stop](/manual/count-in-and-auto-stop/#auto-stop) set to 10 bars.
 - **Bar 3, Beat 2 · 0:42 left:** with auto stop set to a time.
 - **Count-in 2 of 4, Beat 3:** during a [count-in](/manual/count-in-and-auto-stop/#count-in) of more than one bar. A one-bar count-in shows **Count-in, Beat 3**.
+
+Tap the readout to open the [Time Signature](/manual/time-signatures/) sheet.
 
 <Screenshot name="metronome-main" alt="The metronome playing at 120 BPM, with beat 3 lit and the readout Bar 2, Beat 3" only="mac" caption="The readout on Mac." />
 
